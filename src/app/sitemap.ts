@@ -3,6 +3,7 @@ import fleetData from "@/data/fleet.json";
 import { Car } from "@/data/types";
 import { AR_INDEXABLE, LOCALES, ROUTES, urlFor } from "@/i18n/routes";
 import { Locale } from "@/i18n/translations";
+import { AREAS, areaRoute } from "@/data/areas";
 
 const PRIORITY: Record<string, number> = {
     "/": 1,
@@ -72,5 +73,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
-    return [...staticPages, ...carPages];
+    const areaPages: MetadataRoute.Sitemap = locales.flatMap((locale) =>
+        AREAS.map((area) => ({
+            url: urlFor(locale, areaRoute(area.slug)),
+            lastModified,
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+            alternates: alternatesFor(areaRoute(area.slug)),
+        })),
+    );
+
+    return [...staticPages, ...carPages, ...areaPages];
 }

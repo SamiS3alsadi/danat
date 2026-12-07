@@ -24,7 +24,7 @@ const translations = {
       stat2Label: "Local Support",
       stat3Value: "100%",
       stat3Label: "Verified Fleet",
-      verticalLabel: "Est. Dubai · Luxury Mobility",
+      verticalLabel: "Est. 2014 · Dubai",
     },
     trust: {
       item1Title: "Delivery in 60 minutes",
@@ -82,7 +82,7 @@ const translations = {
       trustedLabel: "Dubai's Most Trusted",
       trustedTitle: "Premium Rental",
       points: [
-        { title: "No Deposit Required", desc: "Select cars available with zero security deposit for hassle-free rentals." },
+        { title: "No-Deposit Options", desc: "Most rentals need a refundable security deposit. Select cars are available with no deposit." },
         { title: "Transparent Pricing", desc: "No hidden charges, zero contract fees, and clear insurance policies." },
         { title: "Maintained Fleet", desc: "Our cars undergo regular inspections to ensure peak performance and safety." },
         { title: "Personalized Service", desc: "Dedicated account managers for a seamless and premium experience." },
@@ -223,11 +223,11 @@ const translations = {
       ],
     },
     about: {
-      eyebrow: "Since 2020",
+      eyebrow: "Since 2014",
       title: "Dubai's Premium",
       titleHighlight: "Rental Experience",
-      para1: "Danat Aldonia Rent a Car was founded with a single mission: to provide an unparalleled luxury driving experience in the heart of Dubai. We believe that renting a car should be as exhilarating as driving it.",
-      para2: "Our curated fleet includes the world's most desired marques, from the raw power of Lamborghini and Ferrari to the refined elegance of Rolls Royce and Bentley. We don't just rent cars; we deliver dreams, convenience, and absolute prestige.",
+      para1: "Danat Aldonia Rent a Car has been renting cars in Dubai since 2014. We are a family-run business built on one idea: every customer gets the same standard of service, whether they rent an economy car for a month or a supercar for a day.",
+      para2: "We rent every category, from economy cars and family SUVs to luxury sedans and supercars. We deliver across Dubai, keep pricing clear with no hidden fees, and take bookings directly by phone and WhatsApp.",
       pillars: [
         { icon: "🎯", title: "Our Mission", desc: "To redefine luxury mobility in the UAE through speed, transparency, and an obsession with customer satisfaction." },
         { icon: "💎", title: "Our Values", desc: "Integrity in every contract, excellence in every vehicle, and personalization in every interaction." },
@@ -388,7 +388,7 @@ const translations = {
       stat2Label: "دعم محلي",
       stat3Value: "100%",
       stat3Label: "أسطول موثّق",
-      verticalLabel: "تأسست في دبي · تنقّل فاخر",
+      verticalLabel: "منذ 2014 · دبي",
     },
     trust: {
       item1Title: "توصيل خلال 60 دقيقة",
@@ -441,12 +441,12 @@ const translations = {
     why: {
       eyebrow: "التميّز مضمون",
       title: "لماذا تستأجر من",
-      titleHighlight: "دنات الدنيا؟",
+      titleHighlight: "دانة الدنيا؟",
       desc: "نُعيد تعريف تأجير السيارات الفاخرة في دبي بالجمع بين أسطول عالمي المستوى وخدمة عملاء استثنائية وشفافية تامة.",
       trustedLabel: "الأكثر ثقةً في دبي",
       trustedTitle: "تأجير متميّز",
       points: [
-        { title: "بدون إيداع مسبق", desc: "سيارات مختارة متاحة بدون تأمين للإيجار بكل سهولة ويسر." },
+        { title: "خيارات بدون تأمين مسبق", desc: "معظم الإيجارات تتطلب مبلغ تأمين مسترداً، وتتوفر سيارات مختارة بدون تأمين مسبق." },
         { title: "أسعار شفافة", desc: "لا رسوم خفية، لا رسوم عقود، وسياسات تأمين واضحة." },
         { title: "أسطول مُصان", desc: "تخضع سياراتنا لفحوصات دورية لضمان أعلى مستويات الأداء والسلامة." },
         { title: "خدمة شخصية", desc: "مديرو حسابات مخصصون لتجربة سلسة ومتميزة." },
@@ -587,11 +587,11 @@ const translations = {
       ],
     },
     about: {
-      eyebrow: "منذ 2020",
+      eyebrow: "منذ 2014",
       title: "تجربة الإيجار",
       titleHighlight: "المتميزة في دبي",
-      para1: "تأسست دنات الدنيا لتأجير السيارات بمهمة واحدة: تقديم تجربة قيادة فاخرة لا مثيل لها في قلب دبي. نؤمن بأن استئجار السيارة يجب أن يكون بنفس إثارة قيادتها.",
-      para2: "يضم أسطولنا المختار أبرز العلامات التجارية في العالم، من قوة لامبورغيني وفيراري إلى أناقة رولز رويس وبنتلي. نحن لا نؤجر سيارات فحسب؛ بل نقدم أحلاماً وراحةً ومكانةً لا تضاهى.",
+      para1: "تعمل دانة الدنيا لتأجير السيارات في دبي منذ عام 2014. نحن شركة عائلية قامت على فكرة واحدة: كل عميل يحصل على مستوى الخدمة نفسه، سواء استأجر سيارة اقتصادية لشهر أو سيارة خارقة ليوم واحد.",
+      para2: "نؤجّر جميع الفئات، من السيارات الاقتصادية وسيارات الدفع الرباعي العائلية إلى السيدان الفاخرة والسيارات الخارقة. نوصّل في جميع أنحاء دبي، وأسعارنا واضحة بدون رسوم خفية، ونستقبل الحجوزات مباشرة عبر الهاتف وواتساب.",
       pillars: [
         { icon: "🎯", title: "مهمتنا", desc: "إعادة تعريف التنقل الفاخر في الإمارات من خلال السرعة والشفافية والهوس برضا العملاء." },
         { icon: "💎", title: "قيمنا", desc: "النزاهة في كل عقد، والتميز في كل سيارة، والشخصية في كل تعامل." },
@@ -602,7 +602,7 @@ const translations = {
       eyebrow: "مرن وشفاف",
       title: "من الاقتصادية إلى",
       titleHighlight: "الفاخرة",
-      desc: "مهما كانت ميزانيتك أو ذوقك، دنات الدنيا تملك السيارة المثالية. اكتشف أسعارنا الابتدائية لجميع فئات السيارات.",
+      desc: "مهما كانت ميزانيتك أو ذوقك، دانة الدنيا تملك السيارة المثالية. اكتشف أسعارنا الابتدائية لجميع فئات السيارات.",
       packages: [
         { name: "يومي", discount: "السعر الأساسي", desc: "مثالي ليوم من الإثارة أو اجتماعات الأعمال.", icon: "🚗" },
         { name: "أسبوعي", discount: "وفّر 15%", desc: "مثالي لأسبوع كامل من الاستكشاف في الإمارات.", icon: "📅" },

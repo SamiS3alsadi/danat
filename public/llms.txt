@@ -1,6 +1,6 @@
 # Danat Aldonia Rent a Car – Dubai
 
-> Danat Aldonia rents every category from economy to supercars, with the same service standard: delivery across Dubai, no hidden fees, insurance included, WhatsApp booking.
+> Danat Aldonia Rent a Car is a family-run car rental company in Dubai, operating since 2014. It rents every category from economy cars to supercars on daily, weekly and monthly plans, with delivery across Dubai (usually within 60 minutes), insurance included, no hidden fees, and booking by phone or WhatsApp on +971 52 594 4022.
 
 ## Pages
 
@@ -13,6 +13,15 @@
 - [Contact](https://danataldonia.com/contact): Reach Danat Aldonia via phone, WhatsApp, email, or the Dubai office.
 - [Terms & Conditions](https://danataldonia.com/terms): Rental requirements, booking, insurance, and deposit terms.
 - [Privacy Policy](https://danataldonia.com/privacy): How customer information is collected and used.
+
+## Area guides
+
+- [Car rental in Dubai Marina](https://danataldonia.com/car-rental/dubai-marina): Delivery to towers, hotels and offices in the Marina.
+- [Car rental in JBR](https://danataldonia.com/car-rental/jbr): Delivery to beachfront hotels and residences.
+- [Car rental on Palm Jumeirah](https://danataldonia.com/car-rental/palm-jumeirah): Delivery to hotels, apartments and villas on the Palm.
+- [Car rental in Downtown Dubai](https://danataldonia.com/car-rental/downtown-dubai): Delivery near Burj Khalifa and Dubai Mall.
+- [Car rental in Business Bay](https://danataldonia.com/car-rental/business-bay): Office and hotel-apartment delivery, monthly and corporate rentals.
+- [Car rental at Dubai Airport (DXB)](https://danataldonia.com/car-rental/dubai-airport-dxb): Handover arranged around your flight.
 
 ## Vehicles
 

@@ -1,6 +1,8 @@
 export const siteConfig = {
   name: "Danat Aldonia Rent a Car",
   tagline: "Premium Car Rental Dubai",
+  /** Year the business started trading in Dubai. Drives "since 2014" copy and schema foundingDate. */
+  foundedYear: 2014,
   description:
     "Every car, every budget, one standard of service. Rent economy to supercars in Dubai with 60-minute delivery, insurance included and no hidden fees.",
   phone: "+971525944022",

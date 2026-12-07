@@ -10,6 +10,7 @@ import { siteConfig } from "@/config/site";
 import { BASE_URL, LOCALES, isLocale, urlFor } from "@/i18n/routes";
 import { routeMeta, staticPageMetadata } from "@/i18n/meta";
 import { serverT } from "@/i18n/server";
+import { AREAS } from "@/data/areas";
 
 type LayoutProps = {
   children: React.ReactNode;
@@ -45,8 +46,13 @@ export default async function RootLayout({ children, params }: LayoutProps) {
 
   const organizationSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "AutoRental",
+    "@id": `${BASE_URL}/#business`,
     name: siteConfig.name,
+    alternateName: "دانة الدنيا لتأجير السيارات",
+    foundingDate: String(siteConfig.foundedYear),
+    logo: `${BASE_URL}/images/logo-icon.png`,
+    image: `${BASE_URL}/images/hero-car.webp`,
     description: routeMeta(lang, "/").description,
     url: urlFor(lang, "/"),
     telephone: siteConfig.phone,
@@ -56,6 +62,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
       addressLocality: "Dubai",
       addressCountry: "AE",
     },
+    areaServed: AREAS.map((area) => ({ "@type": "Place", name: `${area.name.en}, Dubai` })),
     sameAs: [siteConfig.instagram],
     priceRange: "AED 200 - AED 5000",
     openingHours: "Mo-Su 00:00-23:59",

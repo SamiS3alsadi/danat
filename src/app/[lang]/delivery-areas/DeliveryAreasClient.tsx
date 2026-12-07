@@ -1,10 +1,12 @@
 "use client";
 
 import { useLanguage } from "@/contexts/LanguageContext";
+import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { AREAS, areaRoute } from "@/data/areas";
 
 export default function DeliveryAreasClient() {
-    const { t } = useLanguage();
+    const { t, locale, localeHref } = useLanguage();
 
     return (
         <div className="bg-black min-h-screen py-24">
@@ -20,6 +22,16 @@ export default function DeliveryAreasClient() {
                     <p style={{ color: 'var(--text-secondary)', fontSize: '18px', maxWidth: '600px', margin: '0 auto' }}>
                         {t.contact.deliverDesc}
                     </p>
+                </div>
+
+                {/* Area guides: each links to its own landing page */}
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '16px', marginBottom: '32px' }}>
+                    {AREAS.map((area) => (
+                        <Link key={area.slug} href={localeHref(areaRoute(area.slug))} className="hover:text-gold transition-colors" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', padding: '20px 24px', backgroundColor: 'var(--surface-primary)', border: '1px solid rgba(197,160,33,0.25)', borderRadius: '12px', color: '#fff', fontWeight: 700, fontSize: '14px' }}>
+                            <span>{area.name[locale]}</span>
+                            <span aria-hidden="true" style={{ color: 'var(--accent-gold)' }}>→</span>
+                        </Link>
+                    ))}
                 </div>
 
                 {/* Areas Grid */}
