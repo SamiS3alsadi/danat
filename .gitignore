@@ -49,3 +49,8 @@ __pycache__/
 
 # vendored skill — local only
 .claude/skills/
+
+# cloudflare (OpenNext build output, wrangler state, local vars)
+.open-next
+.wrangler
+.dev.vars

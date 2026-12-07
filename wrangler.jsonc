@@ -1,0 +1,22 @@
+{
+	// Cloudflare Worker that serves danataldonia.com, built by the OpenNext adapter.
+	// Build:  npx opennextjs-cloudflare build
+	// Deploy: npx opennextjs-cloudflare deploy
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"main": ".open-next/worker.js",
+	"name": "danataldonia",
+	"compatibility_date": "2026-10-01",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference binding; the service name must match "name" above.
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "danataldonia"
+		}
+	],
+	"observability": { "enabled": true }
+}
