@@ -11,12 +11,12 @@ export const siteConfig = {
   instagram: "https://instagram.com/1dubairentacar",
   address: "Dubai, United Arab Emirates",
   get whatsappBase() {
-    return `https://wa.me/${this.phone}`;
+    return `https://wa.me/${this.phone.replace(/\D/g, "")}`;
   },
   get tel() {
     return `tel:${this.phone}`;
   },
   whatsappMessage(text: string) {
-    return `https://wa.me/${this.phone}?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/${this.phone.replace(/\D/g, "")}?text=${encodeURIComponent(text)}`;
   },
 };

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { siteConfig } from "@/config/site";
 import MagneticButton from "@/components/common/MagneticButton";
+import QuickBook from "@/components/home/QuickBook";
 
 const Hero = () => {
     const { t } = useLanguage();
@@ -63,7 +64,6 @@ const Hero = () => {
                     insetInlineStart: '32px',
                     top: '50%',
                     transform: 'translateY(-50%)',
-                    display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
                     gap: '16px',
@@ -139,7 +139,9 @@ const Hero = () => {
                     </div>
                 </div>
 
-                <div style={{ marginTop: '80px', display: 'flex', gap: '48px', alignItems: 'center', flexWrap: 'wrap' }}>
+                <QuickBook />
+
+                <div style={{ marginTop: '48px', display: 'flex', gap: '48px', alignItems: 'center', flexWrap: 'wrap' }}>
                     <div style={{ display: 'flex', flexDirection: 'column' as const }}>
                         <span className="display-serif" style={{ fontSize: '38px', fontWeight: 400, color: 'var(--accent-gold)', lineHeight: 1 }}>{t.hero.stat1Value}</span>
                         <span style={{ fontSize: '10px', color: 'var(--text-muted)', textTransform: 'uppercase' as const, letterSpacing: '0.15em', marginTop: '6px' }}>{t.hero.stat1Label}</span>
