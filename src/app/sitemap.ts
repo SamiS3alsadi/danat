@@ -4,6 +4,7 @@ import { Car } from "@/data/types";
 import { AR_INDEXABLE, LOCALES, ROUTES, urlFor } from "@/i18n/routes";
 import { Locale } from "@/i18n/translations";
 import { AREAS, areaRoute } from "@/data/areas";
+import { GUIDES, guideRoute } from "@/data/guides";
 
 const PRIORITY: Record<string, number> = {
     "/": 1,
@@ -83,5 +84,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     );
 
-    return [...staticPages, ...carPages, ...areaPages];
+    const guidePages: MetadataRoute.Sitemap = locales.flatMap((locale) =>
+        ["/guides", ...GUIDES.map((guide) => guideRoute(guide.slug))].map((route) => ({
+            url: urlFor(locale, route),
+            lastModified,
+            changeFrequency: "monthly" as const,
+            priority: route === "/guides" ? 0.7 : 0.8,
+            alternates: alternatesFor(route),
+        })),
+    );
+
+    return [...staticPages, ...carPages, ...areaPages, ...guidePages];
 }

@@ -27,6 +27,7 @@ const Footer = () => {
                             <Link href={localeHref("/pricing")} className="hover:text-gold transition-colors" style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>{t.footer.links.pricing}</Link>
                             <Link href={localeHref("/about")} className="hover:text-gold transition-colors" style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>{t.footer.links.about}</Link>
                             <Link href={localeHref("/faq")} className="hover:text-gold transition-colors" style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>{t.footer.links.faq}</Link>
+                            <Link href={localeHref("/guides")} className="hover:text-gold transition-colors" style={{ color: 'var(--text-secondary)', fontSize: '14px' }}>{t.nav.guides}</Link>
                         </div>
                     </div>
 

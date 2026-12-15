@@ -26,6 +26,7 @@ const Navbar = () => {
     { name: t.nav.pricing, href: localeHref("/pricing") },
     { name: t.nav.about, href: localeHref("/about") },
     { name: t.nav.faq, href: localeHref("/faq") },
+    { name: t.nav.guides, href: localeHref("/guides") },
     { name: t.nav.contact, href: localeHref("/contact") },
   ];
 
