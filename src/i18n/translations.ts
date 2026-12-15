@@ -83,7 +83,7 @@ const translations = {
       trustedLabel: "Dubai's Most Trusted",
       trustedTitle: "Premium Rental",
       points: [
-        { title: "No-Deposit Options", desc: "Most rentals need a refundable security deposit. Select cars are available with no deposit." },
+        { title: "No Deposit on Most Cars", desc: "Economy, sedan, SUV and family cars need no security deposit. Luxury cars and supercars need a refundable deposit that depends on the car." },
         { title: "Transparent Pricing", desc: "No hidden charges, zero contract fees, and clear insurance policies." },
         { title: "Maintained Fleet", desc: "Our cars undergo regular inspections to ensure peak performance and safety." },
         { title: "Personalized Service", desc: "Dedicated account managers for a seamless and premium experience." },
@@ -112,7 +112,7 @@ const translations = {
         { q: "Do you offer delivery to my location?", a: "Absolutely! We offer fast delivery anywhere in Dubai, including hotels, offices, and Dubai International Airport (DXB), usually within 60 minutes." },
         { q: "What is the insurance policy?", a: "All our rentals include comprehensive insurance. Basic insurance is included in the price, and we offer premium coverage options for additional peace of mind." },
         { q: "Can I pay with both card and cash?", a: "Yes, we accept major credit cards, debit cards, cash, and even cryptocurrency (select options) for payment and security deposits." },
-        { q: "Is a security deposit mandatory?", a: "While most rentals require a security deposit, we have 'No Deposit' options available for select vehicle categories and customers." },
+        { q: "Is a security deposit mandatory?", a: "No, not for most cars. Economy, sedan, SUV and family cars need no deposit. Luxury cars and supercars need a refundable deposit, and the amount depends on the car." },
       ],
     },
     cta: {
@@ -344,7 +344,7 @@ const translations = {
         { heading: "1. Rental Requirements", body: "All drivers must be at least 21 years of age (25 for supercars). A valid UAE driving license or an international driving permit along with a home-country license is required." },
         { heading: "2. Booking & Cancellation", body: "Bookings are confirmed upon receipt of a partial or full payment. Cancellations made within 48 hours of the pickup time may be subject to a cancellation fee." },
         { heading: "3. Insurance & Liability", body: "Vehicle rental includes comprehensive insurance coverage. However, the hirer is responsible for the insurance excess amount in case of an accident where the hirer is at fault (Police Report is mandatory)." },
-        { heading: "4. Security Deposit", body: "A refundable security deposit is required for all rentals. This deposit covers potential traffic fines, Salik charges, or minor damages not covered by insurance. The refund process takes 21-30 business days." },
+        { heading: "4. Security Deposit", body: "Luxury cars and supercars require a refundable security deposit; the amount depends on the car and is confirmed before booking. Other cars require no deposit. The deposit covers traffic fines, Salik charges and minor damage not covered by insurance, and is released within 30 days of the car's return." },
       ],
     },
     specValues: {
@@ -448,7 +448,7 @@ const translations = {
       trustedLabel: "الأكثر ثقةً في دبي",
       trustedTitle: "تأجير متميّز",
       points: [
-        { title: "خيارات بدون تأمين مسبق", desc: "معظم الإيجارات تتطلب مبلغ تأمين مسترداً، وتتوفر سيارات مختارة بدون تأمين مسبق." },
+        { title: "بدون تأمين مسبق لمعظم السيارات", desc: "السيارات الاقتصادية والسيدان وسيارات الدفع الرباعي والعائلية لا تحتاج إلى مبلغ تأمين. أما السيارات الفاخرة والخارقة فتتطلب مبلغ تأمين مسترداً يعتمد على السيارة." },
         { title: "أسعار شفافة", desc: "لا رسوم خفية، لا رسوم عقود، وسياسات تأمين واضحة." },
         { title: "أسطول مُصان", desc: "تخضع سياراتنا لفحوصات دورية لضمان أعلى مستويات الأداء والسلامة." },
         { title: "خدمة شخصية", desc: "مديرو حسابات مخصصون لتجربة سلسة ومتميزة." },
@@ -477,7 +477,7 @@ const translations = {
         { q: "هل تقدمون خدمة التوصيل إلى موقعي؟", a: "بالتأكيد! نقدم توصيلاً سريعاً في أي مكان بدبي، بما في ذلك الفنادق والمكاتب ومطار دبي الدولي (DXB)، في غضون 60 دقيقة عادةً." },
         { q: "ما سياسة التأمين؟", a: "تشمل جميع إيجاراتنا تأميناً شاملاً. يتضمن السعر تأميناً أساسياً، كما نقدم خيارات تغطية متميزة لمزيد من الطمأنينة." },
         { q: "هل يمكنني الدفع بالبطاقة والنقد؟", a: "نعم، نقبل بطاقات الائتمان والخصم الرئيسية والنقد وحتى العملات المشفرة (خيارات محددة) للدفع والودائع الأمنية." },
-        { q: "هل التأمين المسبق إلزامي؟", a: "في حين تتطلب معظم الإيجارات تأميناً مسبقاً، لدينا خيارات 'بدون إيداع' متاحة لفئات مركبات مختارة وعملاء محددين." },
+        { q: "هل التأمين المسبق إلزامي؟", a: "لا، ليس لمعظم السيارات. السيارات الاقتصادية والسيدان وسيارات الدفع الرباعي والعائلية لا تحتاج إلى مبلغ تأمين. أما السيارات الفاخرة والخارقة فتتطلب مبلغ تأمين مسترداً يعتمد على السيارة." },
       ],
     },
     cta: {
@@ -709,7 +709,7 @@ const translations = {
         { heading: "1. شروط الاستئجار", body: "يجب أن يكون عمر جميع السائقين 21 عاماً على الأقل (25 عاماً للسيارات الخارقة). يُطلب وجود رخصة قيادة إماراتية سارية أو رخصة قيادة دولية مع رخصة بلد الإقامة." },
         { heading: "2. الحجز والإلغاء", body: "تُعتمد الحجوزات عند استلام دفعة جزئية أو كاملة. وقد تخضع عمليات الإلغاء التي تُجرى خلال 48 ساعة من موعد الاستلام لرسوم إلغاء." },
         { heading: "3. التأمين والمسؤولية", body: "يشمل تأجير المركبة تغطية تأمينية شاملة. ومع ذلك، يتحمّل المستأجر مبلغ التحمّل في حال وقوع حادث يكون فيه المستأجر مخطئاً (تقرير الشرطة إلزامي)." },
-        { heading: "4. مبلغ التأمين", body: "يُطلب مبلغ تأمين قابل للاسترداد لجميع عمليات الاستئجار. يغطي هذا المبلغ المخالفات المرورية المحتملة ورسوم سالك أو الأضرار البسيطة غير المشمولة بالتأمين. وتستغرق عملية الاسترداد من 21 إلى 30 يوم عمل." },
+        { heading: "4. مبلغ التأمين", body: "تتطلب السيارات الفاخرة والخارقة مبلغ تأمين قابلاً للاسترداد يعتمد على السيارة ويُؤكَّد قبل الحجز، ولا تتطلب باقي السيارات أي مبلغ تأمين. يغطي هذا المبلغ المخالفات المرورية ورسوم سالك والأضرار البسيطة غير المشمولة بالتأمين، ويُعاد خلال 30 يوماً من إرجاع السيارة." },
       ],
     },
     specValues: {

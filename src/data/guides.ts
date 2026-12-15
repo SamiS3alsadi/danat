@@ -198,8 +198,8 @@ export const GUIDES: Guide[] = [
                         ar: "لا تحتاج إلى شراء ملصق أو تسجيل أي شيء. السيارة مسجلة مسبقاً، ويُسجَّل كل عبور تلقائياً، وتدفع شركة التأجير الرسوم ثم تضيفها إلى فاتورتك عند انتهاء الإيجار.",
                     },
                     {
-                        en: "Ask us on WhatsApp how Salik is billed for the car you choose, so there are no surprises.",
-                        ar: "اسألنا على واتساب عن طريقة احتساب سالك للسيارة التي تختارها حتى لا تتفاجأ.",
+                        en: "With us, each Salik gate you pass through is added to your bill at the end of the rental, so the total depends only on how many gates you cross.",
+                        ar: "لدينا، تُضاف كل بوابة سالك تعبرها إلى فاتورتك في نهاية الإيجار، فيعتمد المجموع فقط على عدد البوابات التي تعبرها.",
                     },
                 ],
             },
@@ -254,12 +254,12 @@ export const GUIDES: Guide[] = [
             ar: "مبلغ تأمين السيارات المستأجرة في دبي: الاسترداد خلال 30 يوماً",
         },
         metaDescription: {
-            en: "Why Dubai rental companies hold a security deposit, what can be deducted, and the rule that it must be returned within 30 days. Checked December 2026.",
-            ar: "لماذا تحتجز شركات التأجير في دبي مبلغ تأمين، وما الذي يمكن خصمه منه، والقاعدة التي توجب إعادته خلال 30 يوماً. تمت المراجعة في ديسمبر 2026.",
+            en: "How security deposits work for Dubai car rentals, the 30-day refund rule, and which of our cars need no deposit at all. Checked December 2026.",
+            ar: "كيف يعمل مبلغ التأمين في استئجار السيارات بدبي، وقاعدة الاسترداد خلال 30 يوماً، وأي سياراتنا لا تحتاج إلى أي مبلغ تأمين. تمت المراجعة في ديسمبر 2026.",
         },
         summary: {
-            en: "Most car rentals in Dubai include a refundable security deposit. It covers traffic fines, Salik tolls and any damage during the rental. Under Dubai consumer protection rules, the rental company must release it within 30 days of the car's return, minus any of those charges.",
-            ar: "معظم عقود استئجار السيارات في دبي تتضمن مبلغ تأمين مسترداً، يغطي المخالفات المرورية ورسوم سالك وأي أضرار خلال فترة الإيجار. وبموجب قواعد حماية المستهلك في دبي، يجب على شركة التأجير إعادته خلال 30 يوماً من إرجاع السيارة بعد خصم تلك الرسوم إن وجدت.",
+            en: "Many Dubai rental companies hold a refundable security deposit to cover traffic fines, Salik tolls and damage. At Danat Aldonia, economy, sedan, SUV and family cars need no deposit; only luxury cars and supercars do. Under Dubai rules, a deposit must be released within 30 days of the car's return.",
+            ar: "تحتجز كثير من شركات التأجير في دبي مبلغ تأمين مسترداً لتغطية المخالفات المرورية ورسوم سالك والأضرار. لدى دانة الدنيا، لا تحتاج السيارات الاقتصادية والسيدان وسيارات الدفع الرباعي والعائلية إلى أي مبلغ تأمين، ويقتصر ذلك على السيارات الفاخرة والخارقة. وبموجب قواعد دبي، يجب إعادة مبلغ التأمين خلال 30 يوماً من إرجاع السيارة.",
         },
         reviewed: "2026-12-15",
         sections: [
@@ -294,11 +294,19 @@ export const GUIDES: Guide[] = [
                 ],
             },
             {
-                heading: { en: "No-deposit options", ar: "خيارات بدون تأمين مسبق" },
+                heading: { en: "Our deposit policy", ar: "سياسة التأمين لدينا" },
                 body: [
                     {
-                        en: "Most rentals need a deposit, but select cars are available with no deposit. Ask us on WhatsApp which cars qualify and what the deposit is for the car you want.",
-                        ar: "معظم الإيجارات تتطلب مبلغ تأمين، لكن تتوفر سيارات مختارة بدون تأمين مسبق. اسألنا على واتساب عن السيارات المتاحة بهذا الخيار وعن مبلغ التأمين للسيارة التي تريدها.",
+                        en: "- Economy, sedan, SUV and family cars: no deposit.",
+                        ar: "- السيارات الاقتصادية والسيدان وسيارات الدفع الرباعي والعائلية: بدون مبلغ تأمين.",
+                    },
+                    {
+                        en: "- Luxury cars and supercars: a refundable deposit. The amount depends on the car, and we confirm it before you book.",
+                        ar: "- السيارات الفاخرة والخارقة: مبلغ تأمين مسترد، يعتمد على السيارة ونؤكده لك قبل الحجز.",
+                    },
+                    {
+                        en: "- Traffic fines: you pay the fine itself. We add no admin fee.",
+                        ar: "- المخالفات المرورية: تدفع قيمة المخالفة فقط، دون أي رسوم إدارية منا.",
                     },
                 ],
             },
@@ -322,8 +330,8 @@ export const GUIDES: Guide[] = [
             {
                 q: { en: "How long does a car rental deposit take to come back in Dubai?", ar: "كم يستغرق استرداد مبلغ تأمين السيارة المستأجرة في دبي؟" },
                 a: {
-                    en: "Up to 30 days after you return the car. Dubai rules require rental companies to release it within that time, minus any fines, tolls or damage.",
-                    ar: "حتى 30 يوماً بعد إرجاع السيارة. تُلزم قواعد دبي شركات التأجير بإعادته خلال هذه المدة بعد خصم أي مخالفات أو رسوم أو أضرار.",
+                    en: "Up to 30 days after you return the car. Dubai rules require rental companies to release it within that time, minus any fines, tolls or damage. With us, most cars need no deposit at all.",
+                    ar: "حتى 30 يوماً بعد إرجاع السيارة. تُلزم قواعد دبي شركات التأجير بإعادته خلال هذه المدة بعد خصم أي مخالفات أو رسوم أو أضرار. ولدينا، معظم السيارات لا تحتاج إلى مبلغ تأمين أصلاً.",
                 },
             },
             {
@@ -391,8 +399,8 @@ export const GUIDES: Guide[] = [
                 heading: { en: "4. Returning the car", ar: "4. إرجاع السيارة" },
                 body: [
                     {
-                        en: "You can return the car at the airport before your flight home, or we collect it from your hotel or apartment in Dubai. Tell us which when you book.",
-                        ar: "يمكنك إرجاع السيارة في المطار قبل رحلة عودتك، أو نستلمها من فندقك أو شقتك في دبي. أخبرنا بما تفضّل عند الحجز.",
+                        en: "You can return the car anywhere in the UAE: at the airport before your flight home, at your hotel, or in another emirate. Tell us where when you book.",
+                        ar: "يمكنك إرجاع السيارة في أي مكان في الإمارات: في المطار قبل رحلة عودتك، أو في فندقك، أو في إمارة أخرى. أخبرنا بالمكان عند الحجز.",
                     },
                 ],
             },

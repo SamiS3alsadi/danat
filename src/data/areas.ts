@@ -223,8 +223,8 @@ export const AREAS: Area[] = [
             ar: "أرسل لنا رقم الرحلة والمبنى ووقت الهبوط على واتساب. نؤكد نقطة اللقاء في مبنى وصولك قبل هبوطك. جهّز رخصة القيادة وجواز السفر وتأشيرة الزيارة، والتسليم يستغرق دقائق.",
         },
         goodFor: {
-            en: "An airport handover suits visitors who want to drive straight to their hotel, and residents returning from a trip. You can return the car at the airport or have us collect it from your address in Dubai.",
-            ar: "التسليم في المطار يناسب الزوار الذين يريدون القيادة مباشرة إلى فندقهم، والمقيمين العائدين من السفر. يمكنك إرجاع السيارة في المطار أو نستلمها من عنوانك في دبي.",
+            en: "An airport handover suits visitors who want to drive straight to their hotel, and residents returning from a trip. You can return the car at the airport or anywhere else in the UAE.",
+            ar: "التسليم في المطار يناسب الزوار الذين يريدون القيادة مباشرة إلى فندقهم، والمقيمين العائدين من السفر. يمكنك إرجاع السيارة في المطار أو في أي مكان آخر في الإمارات.",
         },
         faqs: [
             {
