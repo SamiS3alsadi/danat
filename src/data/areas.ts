@@ -237,6 +237,192 @@ export const AREAS: Area[] = [
             },
         ],
     },
+    {
+        slug: "difc",
+        name: { en: "DIFC", ar: "مركز دبي المالي العالمي" },
+        metaTitle: { en: "Car Rental in DIFC Dubai | Danat Aldonia", ar: "تأجير سيارات في مركز دبي المالي | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in DIFC, delivered to your office or hotel, usually within 60 minutes. Sedans, SUVs and luxury cars, daily to monthly. No deposit on most cars.",
+            ar: "استأجر سيارة في مركز دبي المالي العالمي مع التوصيل إلى مكتبك أو فندقك، عادةً خلال 60 دقيقة. سيدان ودفع رباعي وفاخرة. بدون تأمين لمعظم السيارات.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars to DIFC (Dubai International Financial Centre), usually within 60 minutes of booking. Rent by the day, week or month, from economy cars to luxury sedans.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى مركز دبي المالي العالمي، عادةً خلال 60 دقيقة من الحجز. استأجر باليوم أو الأسبوع أو الشهر، من السيارات الاقتصادية إلى السيدان الفاخرة.",
+        },
+        handover: {
+            en: "We meet you at your office tower, hotel lobby or residence in DIFC. Send us the building name on WhatsApp. If you are booking for a visiting colleague, send their name and arrival time and we hand the car over to them.",
+            ar: "نلتقيك عند برج مكتبك أو ردهة فندقك أو مسكنك في المركز المالي. أرسل لنا اسم المبنى على واتساب. وإذا كنت تحجز لزميل زائر، أرسل اسمه ووقت وصوله ونسلّمه السيارة مباشرة.",
+        },
+        goodFor: {
+            en: "DIFC is Dubai's financial district, on Sheikh Zayed Road next to Downtown. Most renters here are business travellers and professionals, and a sedan or luxury car for client meetings is the usual choice.",
+            ar: "مركز دبي المالي العالمي هو الحي المالي في دبي، ويقع على شارع الشيخ زايد بجوار وسط المدينة. معظم المستأجرين هنا رجال أعمال ومهنيون، والخيار المعتاد سيدان أو سيارة فاخرة لاجتماعات العملاء.",
+        },
+        faqs: [
+            {
+                q: { en: "Can you deliver a rental car to my office in DIFC?", ar: "هل توصّلون السيارة إلى مكتبي في المركز المالي؟" },
+                a: { en: "Yes. We deliver to offices, hotels and residences in DIFC, usually within 60 minutes of booking.", ar: "نعم. نوصّل إلى المكاتب والفنادق والمساكن في المركز المالي، عادةً خلال 60 دقيقة من الحجز." },
+            },
+            {
+                q: { en: "Do you offer corporate or monthly rentals in DIFC?", ar: "هل تقدّمون إيجاراً شهرياً أو للشركات في المركز المالي؟" },
+                a: { en: "Yes. Every car has a monthly rate, and we arrange packages for companies on request.", ar: "نعم. لكل سيارة سعر شهري، ونرتّب باقات للشركات عند الطلب." },
+            },
+        ],
+    },
+    {
+        slug: "jumeirah",
+        name: { en: "Jumeirah", ar: "جميرا" },
+        metaTitle: { en: "Car Rental in Jumeirah Dubai | Danat Aldonia", ar: "تأجير سيارات في جميرا دبي | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in Jumeirah, delivered to your villa, hotel or beach apartment, usually within 60 minutes. Economy to supercars. No deposit on most cars.",
+            ar: "استأجر سيارة في جميرا مع التوصيل إلى فيلتك أو فندقك أو شقتك قرب الشاطئ، عادةً خلال 60 دقيقة. من الاقتصادية إلى الخارقة. بدون تأمين لمعظم السيارات.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars across Jumeirah, usually within 60 minutes of booking. We deliver to villas, hotels and apartments, and every category is available, from economy cars to supercars.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى جميع أنحاء جميرا، عادةً خلال 60 دقيقة من الحجز. نوصّل إلى الفلل والفنادق والشقق، وجميع الفئات متاحة من الاقتصادية إلى الخارقة.",
+        },
+        handover: {
+            en: "We come to your villa gate, hotel entrance or building in Jumeirah. Share your location on WhatsApp so the driver finds the right entrance, especially in villa areas where house numbers can be hard to spot.",
+            ar: "نأتي إلى بوابة فيلتك أو مدخل فندقك أو مبناك في جميرا. شارك موقعك على واتساب ليصل السائق إلى المدخل الصحيح، خاصة في مناطق الفلل حيث يصعب أحياناً رؤية أرقام المنازل.",
+        },
+        goodFor: {
+            en: "Jumeirah runs along the coast on Jumeirah Beach Road, with villas, public beaches and hotels. Families often rent an SUV or 7-seater, and visitors staying near the beach often choose a convertible or luxury car.",
+            ar: "تمتد جميرا على الساحل على طول شارع جميرا، وتضم الفلل والشواطئ العامة والفنادق. العائلات تستأجر غالباً سيارة دفع رباعي أو 7 مقاعد، والزوار المقيمون قرب الشاطئ يختارون كثيراً سيارة مكشوفة أو فاخرة.",
+        },
+        faqs: [
+            {
+                q: { en: "Do you deliver rental cars to villas in Jumeirah?", ar: "هل توصّلون السيارات إلى الفلل في جميرا؟" },
+                a: { en: "Yes. We deliver to villas, hotels and apartments across Jumeirah, usually within 60 minutes of booking.", ar: "نعم. نوصّل إلى الفلل والفنادق والشقق في أنحاء جميرا، عادةً خلال 60 دقيقة من الحجز." },
+            },
+            {
+                q: { en: "Can I rent a 7-seater for a family in Jumeirah?", ar: "هل يمكنني استئجار سيارة 7 مقاعد للعائلة في جميرا؟" },
+                a: { en: "Yes. 7-seaters and family SUVs are available, and they need no security deposit.", ar: "نعم. سيارات 7 مقاعد والدفع الرباعي العائلية متاحة، ولا تحتاج إلى مبلغ تأمين." },
+            },
+        ],
+    },
+    {
+        slug: "al-barsha",
+        name: { en: "Al Barsha", ar: "البرشاء" },
+        metaTitle: { en: "Car Rental in Al Barsha Dubai | Danat Aldonia", ar: "تأجير سيارات في البرشاء دبي | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in Al Barsha, near Mall of the Emirates, delivered to your hotel or apartment, usually within 60 minutes. Daily, weekly and monthly.",
+            ar: "استأجر سيارة في البرشاء قرب مول الإمارات مع التوصيل إلى فندقك أو شقتك، عادةً خلال 60 دقيقة. يومي وأسبوعي وشهري.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars to Al Barsha, usually within 60 minutes of booking. We cover the hotels and apartments around Mall of the Emirates, with daily, weekly and monthly plans.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى البرشاء، عادةً خلال 60 دقيقة من الحجز. نغطي الفنادق والشقق حول مول الإمارات، بخطط يومية وأسبوعية وشهرية.",
+        },
+        handover: {
+            en: "We deliver to your hotel entrance or apartment building in Al Barsha. Send the building name on WhatsApp and we confirm the time before we leave.",
+            ar: "نوصّل إلى مدخل فندقك أو مبنى شقتك في البرشاء. أرسل اسم المبنى على واتساب ونؤكد الموعد قبل الانطلاق.",
+        },
+        goodFor: {
+            en: "Al Barsha sits beside Sheikh Zayed Road and Mall of the Emirates, with many mid-range hotels and apartments. It suits visitors on a budget and residents who rent monthly, and economy cars and sedans are the usual choice.",
+            ar: "تقع البرشاء بجانب شارع الشيخ زايد ومول الإمارات، وتضم كثيراً من الفنادق والشقق متوسطة السعر. تناسب الزوار ذوي الميزانية المحدودة والمقيمين الذين يستأجرون شهرياً، والخيار المعتاد سيارات اقتصادية وسيدان.",
+        },
+        faqs: [
+            {
+                q: { en: "Can you deliver a car near Mall of the Emirates?", ar: "هل توصّلون السيارة قرب مول الإمارات؟" },
+                a: { en: "Yes. We deliver to hotels and apartments in Al Barsha, around Mall of the Emirates, usually within 60 minutes of booking.", ar: "نعم. نوصّل إلى الفنادق والشقق في البرشاء حول مول الإمارات، عادةً خلال 60 دقيقة من الحجز." },
+            },
+            {
+                q: { en: "Do I need a deposit for an economy car in Al Barsha?", ar: "هل أحتاج مبلغ تأمين لسيارة اقتصادية في البرشاء؟" },
+                a: { en: "No. Economy cars, sedans, SUVs and family cars need no security deposit.", ar: "لا. السيارات الاقتصادية والسيدان والدفع الرباعي والعائلية لا تحتاج إلى مبلغ تأمين." },
+            },
+        ],
+    },
+    {
+        slug: "deira",
+        name: { en: "Deira", ar: "ديرة" },
+        metaTitle: { en: "Car Rental in Deira Dubai | Danat Aldonia", ar: "تأجير سيارات في ديرة دبي | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in Deira, close to Dubai Airport and the Creek, delivered to your hotel or office, usually within 60 minutes. No deposit on most cars.",
+            ar: "استأجر سيارة في ديرة قرب مطار دبي والخور مع التوصيل إلى فندقك أو مكتبك، عادةً خلال 60 دقيقة. بدون تأمين لمعظم السيارات.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars to Deira, usually within 60 minutes of booking. Deira is close to Dubai International Airport, so it is a common pickup point for visitors who land and want a car straight away.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى ديرة، عادةً خلال 60 دقيقة من الحجز. تقع ديرة قرب مطار دبي الدولي، لذلك فهي نقطة استلام شائعة للزوار الذين يريدون سيارة فور وصولهم.",
+        },
+        handover: {
+            en: "We deliver to hotels, offices and apartments in Deira. Streets around the souks get busy, so we agree a handover point that is easy to stop at. Send your location on WhatsApp.",
+            ar: "نوصّل إلى الفنادق والمكاتب والشقق في ديرة. الشوارع حول الأسواق تزدحم، لذلك نتفق على نقطة تسليم يسهل التوقف عندها. أرسل موقعك على واتساب.",
+        },
+        goodFor: {
+            en: "Deira is one of Dubai's oldest districts, on the east side of Dubai Creek, with the Gold and Spice Souks and many business hotels. Visitors and traders here usually rent an economy car or sedan.",
+            ar: "ديرة من أقدم أحياء دبي، على الضفة الشرقية لخور دبي، وتضم سوق الذهب وسوق التوابل والكثير من فنادق الأعمال. الزوار والتجار هنا يستأجرون عادةً سيارة اقتصادية أو سيدان.",
+        },
+        faqs: [
+            {
+                q: { en: "Can I get a rental car delivered to my hotel in Deira?", ar: "هل يمكن توصيل السيارة المستأجرة إلى فندقي في ديرة؟" },
+                a: { en: "Yes. We deliver to hotels, offices and apartments in Deira, usually within 60 minutes of booking.", ar: "نعم. نوصّل إلى الفنادق والمكاتب والشقق في ديرة، عادةً خلال 60 دقيقة من الحجز." },
+            },
+            {
+                q: { en: "Can I return the car somewhere other than Deira?", ar: "هل يمكنني إرجاع السيارة في مكان غير ديرة؟" },
+                a: { en: "Yes. You can return the car anywhere in the UAE. Tell us where when you book.", ar: "نعم. يمكنك إرجاع السيارة في أي مكان في الإمارات. أخبرنا بالمكان عند الحجز." },
+            },
+        ],
+    },
+    {
+        slug: "mirdif",
+        name: { en: "Mirdif", ar: "مردف" },
+        metaTitle: { en: "Car Rental in Mirdif Dubai | Danat Aldonia", ar: "تأجير سيارات في مردف دبي | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in Mirdif, delivered to your villa or apartment, usually within 60 minutes. Family SUVs and 7-seaters with no deposit. Daily to monthly.",
+            ar: "استأجر سيارة في مردف مع التوصيل إلى فيلتك أو شقتك، عادةً خلال 60 دقيقة. سيارات دفع رباعي عائلية و7 مقاعد بدون تأمين. يومي إلى شهري.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars to Mirdif, usually within 60 minutes of booking. We deliver to villas and apartments, with daily, weekly and monthly plans in every category.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى مردف، عادةً خلال 60 دقيقة من الحجز. نوصّل إلى الفلل والشقق، بخطط يومية وأسبوعية وشهرية في جميع الفئات.",
+        },
+        handover: {
+            en: "We come to your villa or building in Mirdif. Share your location pin on WhatsApp, since many villa streets look alike.",
+            ar: "نأتي إلى فيلتك أو مبناك في مردف. شارك موقعك على واتساب، فكثير من شوارع الفلل متشابهة.",
+        },
+        goodFor: {
+            en: "Mirdif is a residential area near Dubai International Airport, with villas and City Centre Mirdif mall. Families here often rent an SUV or 7-seater, and many residents rent monthly.",
+            ar: "مردف منطقة سكنية قرب مطار دبي الدولي، تضم الفلل ومركز سيتي سنتر مردف التجاري. العائلات هنا تستأجر غالباً سيارة دفع رباعي أو 7 مقاعد، وكثير من المقيمين يستأجرون شهرياً.",
+        },
+        faqs: [
+            {
+                q: { en: "Do you deliver family cars to Mirdif?", ar: "هل توصّلون السيارات العائلية إلى مردف؟" },
+                a: { en: "Yes. We deliver SUVs, 7-seaters and every other category to villas and apartments in Mirdif, usually within 60 minutes.", ar: "نعم. نوصّل سيارات الدفع الرباعي و7 مقاعد وجميع الفئات إلى الفلل والشقق في مردف، عادةً خلال 60 دقيقة." },
+            },
+            {
+                q: { en: "Can I rent a car monthly in Mirdif?", ar: "هل يمكنني استئجار سيارة شهرياً في مردف؟" },
+                a: { en: "Yes. Every car has a monthly rate, and the monthly rate costs less per day than renting daily.", ar: "نعم. لكل سيارة سعر شهري، والسعر الشهري أقل لليوم الواحد من الإيجار اليومي." },
+            },
+        ],
+    },
+    {
+        slug: "dubai-silicon-oasis",
+        name: { en: "Dubai Silicon Oasis", ar: "واحة دبي للسيليكون" },
+        metaTitle: { en: "Car Rental in Dubai Silicon Oasis | Danat Aldonia", ar: "تأجير سيارات في واحة دبي للسيليكون | دانة الدنيا" },
+        metaDescription: {
+            en: "Rent a car in Dubai Silicon Oasis, delivered to your apartment or office, usually within 60 minutes. Monthly rentals with no deposit on most cars.",
+            ar: "استأجر سيارة في واحة دبي للسيليكون مع التوصيل إلى شقتك أو مكتبك، عادةً خلال 60 دقيقة. إيجار شهري بدون تأمين لمعظم السيارات.",
+        },
+        intro: {
+            en: "Danat Aldonia delivers rental cars to Dubai Silicon Oasis, usually within 60 minutes of booking. Rent by the day, week or month, from economy cars to luxury cars.",
+            ar: "توصّل دانة الدنيا السيارات المستأجرة إلى واحة دبي للسيليكون، عادةً خلال 60 دقيقة من الحجز. استأجر باليوم أو الأسبوع أو الشهر، من السيارات الاقتصادية إلى الفاخرة.",
+        },
+        handover: {
+            en: "We deliver to apartment buildings, offices and the campus area in Dubai Silicon Oasis. Send the building name on WhatsApp and we confirm the time.",
+            ar: "نوصّل إلى المباني السكنية والمكاتب ومنطقة الحرم في واحة دبي للسيليكون. أرسل اسم المبنى على واتساب ونؤكد الموعد.",
+        },
+        goodFor: {
+            en: "Dubai Silicon Oasis is a technology free zone and residential community on the Dubai–Al Ain Road. Most renters here are residents and professionals who need a car for daily commuting, so monthly rentals of economy cars and sedans are common.",
+            ar: "واحة دبي للسيليكون منطقة حرة للتقنية ومجتمع سكني على طريق دبي العين. معظم المستأجرين هنا مقيمون ومهنيون يحتاجون سيارة للتنقل اليومي، لذلك يشيع الإيجار الشهري للسيارات الاقتصادية والسيدان.",
+        },
+        faqs: [
+            {
+                q: { en: "Do you deliver rental cars to Dubai Silicon Oasis?", ar: "هل توصّلون السيارات إلى واحة دبي للسيليكون؟" },
+                a: { en: "Yes. We deliver to apartments and offices in Dubai Silicon Oasis, usually within 60 minutes of booking.", ar: "نعم. نوصّل إلى الشقق والمكاتب في واحة دبي للسيليكون، عادةً خلال 60 دقيقة من الحجز." },
+            },
+            {
+                q: { en: "What do residents need to rent a car monthly?", ar: "ما الذي يحتاجه المقيم لاستئجار سيارة شهرياً؟" },
+                a: { en: "A UAE driving licence, your Emirates ID and a copy of your passport.", ar: "رخصة قيادة إماراتية، والهوية الإماراتية، وصورة من جواز السفر." },
+            },
+        ],
+    },
 ];
 
 export function findArea(slug: string): Area | undefined {

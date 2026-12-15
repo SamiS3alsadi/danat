@@ -158,7 +158,7 @@ export const GUIDES: Guide[] = [
             ar: "رسوم سالك للسيارات المستأجرة في دبي (أسعار 2026)",
         },
         metaDescription: {
-            en: "How Salik toll gates work in a Dubai rental car: AED 6.30 at peak, AED 4.20 off-peak, free from 1am to 6am, and how the charges reach you. Checked December 2026.",
+            en: "How Salik toll gates work in a Dubai rental car: AED 6.30 at peak, AED 4.20 off-peak, free from 1am to 6am, and how the charges reach you.",
             ar: "كيف تعمل بوابات سالك في السيارة المستأجرة بدبي: 6.30 درهم في الذروة و4.20 خارجها ومجاناً من 1 إلى 6 صباحاً، وكيف تُحتسب عليك. تمت المراجعة في ديسمبر 2026.",
         },
         summary: {
@@ -423,6 +423,166 @@ export const GUIDES: Guide[] = [
         ],
         sources: [{ name: "Dubai Airports", url: "https://www.dubaiairports.ae" }],
         related: ["/car-rental/dubai-airport-dxb", "/guides/rent-a-car-in-dubai-as-a-tourist", "/fleet"],
+    },
+    {
+        slug: "monthly-car-rental-dubai",
+        title: { en: "Monthly Car Rental in Dubai: What to Know", ar: "الإيجار الشهري للسيارات في دبي: ما تحتاج معرفته" },
+        metaTitle: { en: "Monthly Car Rental in Dubai: Licence, Costs, Tips", ar: "الإيجار الشهري للسيارات في دبي: الرخصة والتكلفة ونصائح" },
+        metaDescription: {
+            en: "How monthly car rental works in Dubai for residents and visitors: licence rules, what the monthly price covers, Salik, deposits and returns.",
+            ar: "كيف يعمل الإيجار الشهري للسيارات في دبي للمقيمين والزوار: قواعد الرخصة، وما يشمله السعر الشهري، وسالك، ومبلغ التأمين، والإرجاع. تمت المراجعة في ديسمبر 2026.",
+        },
+        summary: {
+            en: "A monthly rental costs less per day than renting daily, and it is the usual choice for new residents and long stays. Residents need a UAE driving licence; visitors can rent monthly on a recognised home licence or an International Driving Permit. With us, most cars need no deposit.",
+            ar: "الإيجار الشهري أقل تكلفة لليوم الواحد من الإيجار اليومي، وهو الخيار المعتاد للمقيمين الجدد والإقامات الطويلة. يحتاج المقيمون إلى رخصة قيادة إماراتية، ويمكن للزوار الاستئجار شهرياً برخصة بلدهم المعترف بها أو برخصة قيادة دولية. ولدينا، معظم السيارات لا تحتاج إلى مبلغ تأمين.",
+        },
+        reviewed: "2026-12-15",
+        sections: [
+            {
+                heading: { en: "Who rents monthly", ar: "من يستأجر شهرياً" },
+                body: [
+                    { en: "- New residents waiting to buy a car", ar: "- المقيمون الجدد الذين ينتظرون شراء سيارة" },
+                    { en: "- Professionals on contracts of a few months", ar: "- المهنيون في عقود عمل لبضعة أشهر" },
+                    { en: "- Families visiting for the season", ar: "- العائلات الزائرة خلال الموسم" },
+                    { en: "- Companies that need cars for staff", ar: "- الشركات التي تحتاج سيارات لموظفيها" },
+                ],
+            },
+            {
+                heading: { en: "Licence rules", ar: "قواعد الرخصة" },
+                body: [
+                    {
+                        en: "- UAE residents must drive on a UAE driving licence. Bring your Emirates ID and a copy of your passport.",
+                        ar: "- يجب على المقيمين في الإمارات القيادة برخصة إماراتية. أحضر الهوية الإماراتية وصورة من جواز السفر.",
+                    },
+                    {
+                        en: "- Visitors can rent on a home licence from a recognised country, or with an International Driving Permit, together with a passport and visit visa.",
+                        ar: "- يمكن للزوار الاستئجار برخصة بلدهم إذا كانت من دولة معترف بها، أو برخصة قيادة دولية، مع جواز السفر وتأشيرة الزيارة.",
+                    },
+                    {
+                        en: "If you become a resident during the rental, switch to a UAE licence before you keep driving.",
+                        ar: "إذا أصبحت مقيماً خلال فترة الإيجار، انتقل إلى رخصة إماراتية قبل متابعة القيادة.",
+                    },
+                ],
+            },
+            {
+                heading: { en: "What to ask before you book", ar: "ما تسأل عنه قبل الحجز" },
+                body: [
+                    { en: "- The monthly price and what it includes (insurance, maintenance)", ar: "- السعر الشهري وما يشمله (التأمين والصيانة)" },
+                    { en: "- The mileage allowance per day or per month", ar: "- حد المسافة المسموح يومياً أو شهرياً" },
+                    { en: "- Whether a deposit is needed for the car you want", ar: "- هل تحتاج السيارة التي تريدها إلى مبلغ تأمين" },
+                    { en: "- How Salik tolls and traffic fines are billed", ar: "- كيف تُحتسب رسوم سالك والمخالفات المرورية" },
+                ],
+            },
+            {
+                heading: { en: "How it works with us", ar: "كيف يعمل لدينا" },
+                body: [
+                    { en: "- No deposit on economy, sedan, SUV and family cars. Luxury cars and supercars need a deposit that depends on the car.", ar: "- بدون مبلغ تأمين للسيارات الاقتصادية والسيدان والدفع الرباعي والعائلية. أما السيارات الفاخرة والخارقة فتحتاج مبلغ تأمين يعتمد على السيارة." },
+                    { en: "- Each Salik gate you pass through is added to your bill.", ar: "- تُضاف كل بوابة سالك تعبرها إلى فاتورتك." },
+                    { en: "- Traffic fines are charged at the fine amount, with no admin fee.", ar: "- تُحتسب المخالفات المرورية بقيمة المخالفة فقط، دون رسوم إدارية." },
+                    { en: "- We deliver the car to you, and you can return it anywhere in the UAE.", ar: "- نوصّل السيارة إليك، ويمكنك إرجاعها في أي مكان في الإمارات." },
+                    { en: "Send us the car type and start date on WhatsApp for a monthly price.", ar: "أرسل لنا نوع السيارة وتاريخ البدء على واتساب لتحصل على السعر الشهري." },
+                ],
+            },
+        ],
+        faqs: [
+            {
+                q: { en: "Is monthly car rental cheaper in Dubai?", ar: "هل الإيجار الشهري للسيارات أرخص في دبي؟" },
+                a: { en: "Yes, per day. A monthly rate costs less per day than renting the same car daily.", ar: "نعم، لليوم الواحد. السعر الشهري أقل لليوم الواحد من استئجار السيارة نفسها يومياً." },
+            },
+            {
+                q: { en: "Can a tourist rent a car monthly in Dubai?", ar: "هل يمكن للسائح استئجار سيارة شهرياً في دبي؟" },
+                a: { en: "Yes, with a passport, a visit visa and a valid licence: a home licence from a recognised country, or an International Driving Permit.", ar: "نعم، بجواز السفر وتأشيرة الزيارة ورخصة سارية: رخصة بلده إذا كانت من دولة معترف بها، أو رخصة قيادة دولية." },
+            },
+        ],
+        sources: [
+            { name: "Khaleej Times: renting a car in Dubai, residents and tourists", url: "https://khaleejtimes.com/life-and-living/uae-rent-a-car-from-dh65-per-day-in-dubai-heres-how?amp=1" },
+            { name: "Roads and Transport Authority (RTA)", url: "https://www.rta.ae" },
+        ],
+        related: ["/car-rental/business-bay", "/car-rental/dubai-silicon-oasis", "/guides/salik-tolls-for-rental-cars", "/guides/dubai-car-rental-security-deposit"],
+    },
+    {
+        slug: "dubai-to-abu-dhabi-by-rental-car",
+        title: { en: "Driving from Dubai to Abu Dhabi in a Rental Car", ar: "القيادة من دبي إلى أبوظبي بسيارة مستأجرة" },
+        metaTitle: { en: "Dubai to Abu Dhabi by Rental Car: Route, Tolls, Tips", ar: "من دبي إلى أبوظبي بسيارة مستأجرة: الطريق والرسوم ونصائح" },
+        metaDescription: {
+            en: "Driving from Dubai to Abu Dhabi: about 140 km on the E11, Darb toll gates, speed limits with no buffer in Abu Dhabi, and returning the car.",
+            ar: "القيادة من دبي إلى أبوظبي: نحو 140 كم عبر E11، وبوابات درب، وحدود السرعة بدون هامش في أبوظبي، وإرجاع السيارة. تمت المراجعة في ديسمبر 2026.",
+        },
+        summary: {
+            en: "Dubai to Abu Dhabi is about 140 km on the E11 and usually takes 1 hour 15 minutes to 1 hour 30 minutes. You can drive our rental cars there. Expect Abu Dhabi's Darb tolls on the way in, and note that Abu Dhabi has no speed buffer.",
+            ar: "المسافة من دبي إلى أبوظبي نحو 140 كم عبر طريق E11، وتستغرق عادةً من ساعة وربع إلى ساعة ونصف. يمكنك قيادة سياراتنا المستأجرة إلى هناك. توقّع رسوم درب في أبوظبي عند الدخول، وانتبه إلى أن أبوظبي لا تطبّق هامشاً على حدود السرعة.",
+        },
+        reviewed: "2026-12-15",
+        sections: [
+            {
+                heading: { en: "The route", ar: "الطريق" },
+                body: [
+                    {
+                        en: "Most drivers take the E11. In Dubai it is Sheikh Zayed Road; it continues past Jebel Ali to Abu Dhabi. The inland E311 (Sheikh Mohammed bin Zayed Road) is the alternative when the E11 is busy.",
+                        ar: "يسلك معظم السائقين طريق E11، وهو في دبي شارع الشيخ زايد ويمتد بعد جبل علي حتى أبوظبي. والبديل عند ازدحامه هو الطريق الداخلي E311 (شارع الشيخ محمد بن زايد).",
+                    },
+                    {
+                        en: "Leave Dubai before 7am or after 10am on weekdays to avoid the worst traffic.",
+                        ar: "غادر دبي قبل 7 صباحاً أو بعد 10 صباحاً في أيام العمل لتتجنب أشد الازدحام.",
+                    },
+                ],
+            },
+            {
+                heading: { en: "Tolls on the way", ar: "الرسوم على الطريق" },
+                body: [
+                    {
+                        en: "- Salik gates in Dubai: AED 6.30 at peak times, AED 4.20 off-peak.",
+                        ar: "- بوابات سالك في دبي: 6.30 درهم في الذروة و4.20 درهم خارجها.",
+                    },
+                    {
+                        en: "- Darb, Abu Dhabi's toll: the Ghantoot gate on the E11 charges AED 4 per crossing at any time of day, since May 2026.",
+                        ar: "- درب، نظام الرسوم في أبوظبي: بوابة غنتوت على E11 تحتسب 4 دراهم لكل عبور في أي وقت، منذ مايو 2026.",
+                    },
+                    {
+                        en: "- Darb bridge gates into Abu Dhabi city: AED 4 at peak times, Monday to Saturday, 7am to 9am and 3pm to 7pm. Free on Sundays and public holidays.",
+                        ar: "- بوابات درب على الجسور المؤدية إلى مدينة أبوظبي: 4 دراهم في الذروة، من الاثنين إلى السبت، من 7 إلى 9 صباحاً ومن 3 إلى 7 مساءً، ومجانية أيام الأحد والعطل الرسمية.",
+                    },
+                    {
+                        en: "Ask us on WhatsApp how Darb crossings are billed on your rental.",
+                        ar: "اسألنا على واتساب عن طريقة احتساب رسوم درب على إيجارك.",
+                    },
+                ],
+            },
+            {
+                heading: { en: "Speed limits", ar: "حدود السرعة" },
+                body: [
+                    {
+                        en: "Abu Dhabi enforces the number on the sign, with no buffer, so drive at or below the posted limit once you cross into the emirate. Speed cameras are frequent along the whole route.",
+                        ar: "تطبّق أبوظبي الرقم المكتوب على اللوحة دون أي هامش، فالتزم بالحد المعلن أو أقل منه بعد دخولك الإمارة. كاميرات السرعة كثيرة على امتداد الطريق.",
+                    },
+                ],
+            },
+            {
+                heading: { en: "Returning the car", ar: "إرجاع السيارة" },
+                body: [
+                    {
+                        en: "You don't have to drive back. You can return the car anywhere in the UAE, including Abu Dhabi. Tell us where when you book.",
+                        ar: "لا يلزمك العودة بالسيارة. يمكنك إرجاعها في أي مكان في الإمارات، ومنها أبوظبي. أخبرنا بالمكان عند الحجز.",
+                    },
+                ],
+            },
+        ],
+        faqs: [
+            {
+                q: { en: "How long is the drive from Dubai to Abu Dhabi?", ar: "كم تستغرق القيادة من دبي إلى أبوظبي؟" },
+                a: { en: "About 140 km on the E11, usually 1 hour 15 minutes to 1 hour 30 minutes in normal traffic.", ar: "نحو 140 كم عبر E11، وتستغرق عادةً من ساعة وربع إلى ساعة ونصف في حركة مرور عادية." },
+            },
+            {
+                q: { en: "Can I drop off a Dubai rental car in Abu Dhabi?", ar: "هل يمكنني إرجاع سيارة مستأجرة من دبي في أبوظبي؟" },
+                a: { en: "With us, yes. You can return the car anywhere in the UAE, including Abu Dhabi.", ar: "لدينا، نعم. يمكنك إرجاع السيارة في أي مكان في الإمارات، ومنها أبوظبي." },
+            },
+        ],
+        sources: [
+            { name: "Abu Dhabi Mobility: Darb", url: "https://admobility.gov.ae/en/darb" },
+            { name: "Khaleej Times: new Darb gates from May 2026", url: "https://www.khaleejtimes.com/uae/abu-dhabi-darb-toll-gates-ghantoot-al-qurm-may-4-expansion" },
+            { name: "Salik", url: "https://www.salik.ae" },
+        ],
+        related: ["/guides/salik-tolls-for-rental-cars", "/car-rental/dubai-marina", "/fleet"],
     },
 ];
 
